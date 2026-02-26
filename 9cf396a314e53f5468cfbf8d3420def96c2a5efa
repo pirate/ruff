@@ -1,0 +1,35 @@
+crates/ruff_python_formatter/resources/test/fixtures/ruff/ignore_excess_whitespace_before_trailing_comments.options.json
+  aa19658d7eaf7a09 1-6
+crates/ruff_python_formatter/src/comments/format.rs
+  aa19658d7eaf7a09 376-382,390,398-399,405,416-422,424-432
+crates/ruff_python_formatter/src/options.rs
+  aa19658d7eaf7a09 48-51,94,136-137,180-182
+crates/ruff_workspace/src/options.rs
+  aa19658d7eaf7a09 3728-3744
+crates/ruff_python_formatter/resources/test/fixtures/ruff/ignore_excess_whitespace_before_trailing_comments.py
+  aa19658d7eaf7a09 1-5
+crates/ruff_workspace/src/configuration.rs
+  aa19658d7eaf7a09 204-206,1257,1288-1289,1311-1313
+crates/ruff_workspace/src/settings.rs
+  aa19658d7eaf7a09 194,240-242,278-279,303
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.1.5",
+  "base_commit_sha": "9cf396a314e53f5468cfbf8d3420def96c2a5efa",
+  "prompts": {
+    "aa19658d7eaf7a09": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "019c995f-7f68-7be2-a0da-37c92b71d007",
+        "model": "gpt-5.3-codex"
+      },
+      "human_author": "Nick Sweeting <git@sweeting.me>",
+      "messages": [],
+      "total_additions": 89,
+      "total_deletions": 5,
+      "accepted_lines": 89,
+      "overriden_lines": 0
+    }
+  }
+}
